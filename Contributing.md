@@ -14,7 +14,7 @@ To do this:
 
 * Create a  [new issue](https://github.com/paclets/PacletServer/issues/new)  and copy in your paclet file (as a .zip file)
 
- [![contributing-1514536702581141386](/img/contributing-1514536702581141386.png)](https://github.com/paclets/PacletServer/issues/new)
+ [![contributing-1514536702581141386](./img/contributing-1514536702581141386.png)](https://github.com/paclets/PacletServer/issues/new)
 
 A maintainer will handle the rest and close the issue once the paclet is merged in.
 
@@ -28,7 +28,7 @@ The way you'll do this is:
 
 * Create a  [new issue](https://github.com/paclets/PacletServer/issues/new)  and provide the details for your paclet:
 
- ![contributing-4614398490955422427](/img/contributing-4614398490955422427.png)
+ ![contributing-4614398490955422427](./img/contributing-4614398490955422427.png)
 
 A maintainer will add your info to the  [IncludedPaclets file](https://github.com/paclets/PacletServer/blob/master/ReviewQueue/IncludedPaclets.wl)  and then in a future build it will be downloaded and merged in.
 
@@ -42,19 +42,19 @@ This is the best way to make large-scale changes to the server. There are three 
 
 * Create a fork of the repository in your GitHub account:
 
- ![contributing-1938869243669002660](/img/contributing-1938869243669002660.png)
+ ![contributing-1938869243669002660](./img/contributing-1938869243669002660.png)
 
 * Clone this fork locally:
 
- ![contributing-3602680150337386159](/img/contributing-3602680150337386159.png) 
+ ![contributing-3602680150337386159](./img/contributing-3602680150337386159.png) 
 
 Alternately, instead of cloning locally, you can make changes via the GitHub web interface:
 
- ![contributing-9114048340917843819](/img/contributing-9114048340917843819.png)
+ ![contributing-9114048340917843819](./img/contributing-9114048340917843819.png)
 
 * Add your paclets to the   ```ReviewQueue```  folder and submit a pull request:
 
- ![contributing-535681948188610017](/img/contributing-535681948188610017.png)
+ ![contributing-535681948188610017](./img/contributing-535681948188610017.png)
 
 <a id="via-interface-paclet" style="width:0;height:0;margin:0;padding:0;">&zwnj;</a>
 
