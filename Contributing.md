@@ -62,4 +62,4 @@ Alternately, instead of cloning locally, you can make changes via the GitHub web
 
 There is a helper paclet on the server to make this process easier. You can use it to register paclets or to fork, clone, add paclets, and submit pull requests. You can get the  [PublicPacletServer paclet](https://paclets.github.io/PacletServer/publicpacletserver.html)  on the paclet server.
 
-More instructions can be found on the  [Interface Paclet page](InterfacePaclet.md) .
+More instructions can be found on the  [Interface Paclet page](Interface%20Paclet) .
