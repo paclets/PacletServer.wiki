@@ -6,7 +6,7 @@ Installing things from the server is a simple process. It's three steps:
 
 * Follow the installation instructions on the page:
 
-![installation-3905289288399874818](/img/installation-3905289288399874818.png)
+![installation-3905289288399874818](./img/installation-3905289288399874818.png)
 
 ### Downloads
 

@@ -6,14 +6,14 @@ Most of the underlying interface code is based on tools in the  [BTools package]
 
 For more info see the various pages in the Wiki:
 
-* [Installation](Installation.md)
+* [Installation](Installation)
 
-* [Contributing](Contributing.md)
+* [Contributing](Contributing)
 
-* [Customization](Customization.md)
+* [Customization](Customization)
 
-* [Interface Paclet](InterfacePaclet.md)
+* [Interface Paclet](Interface%20Paclet)
 
-* [Bugs](Bugs.md)
+* [Bugs](Bugs)
 
-* [Paclets](Paclets.md)
+* [Paclets](Paclets)

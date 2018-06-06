@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       158,          7]
-NotebookDataLength[    216441,       3610]
-NotebookOptionsPosition[    215328,       3584]
-NotebookOutlinePosition[    215756,       3601]
-CellTagsIndexPosition[    215713,       3598]
+NotebookDataLength[    216491,       3611]
+NotebookOptionsPosition[    215378,       3585]
+NotebookOutlinePosition[    215806,       3602]
+CellTagsIndexPosition[    215763,       3599]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -22,15 +22,16 @@ Cell[BoxData[
  RowBox[{"<|", "\[IndentingNewLine]", 
   RowBox[{"\"\<ExportOptions\>\"", "\[Rule]", "\[IndentingNewLine]", 
    RowBox[{"{", "\[IndentingNewLine]", 
-    RowBox[{"\"\<ContentExtension\>\"", "\[Rule]", "\"\<\>\""}], 
+    RowBox[{"\"\<ContentExtension\>\"", "\[Rule]", "\"\<.\>\""}], 
     "\[IndentingNewLine]", "}"}]}], "\[IndentingNewLine]", "|>"}]], "Metadata",\
 
  CellChangeTimes->{{3.732830406695567*^9, 3.732830432925774*^9}, {
   3.7328323350873213`*^9, 3.7328323409624166`*^9}, {3.737252361301955*^9, 
   3.737252376535769*^9}, {3.737252498001544*^9, 3.737252523498064*^9}, {
   3.737252573922865*^9, 3.7372525751526546`*^9}, {3.7373139225632677`*^9, 
-  3.7373139239475603`*^9}},ExpressionUUID->"b46d40d5-866d-4dc9-b8a5-\
-8fae0ca34f57"],
+  3.7373139239475603`*^9}, {3.737314095852454*^9, 
+  3.737314096688155*^9}},ExpressionUUID->"a392ad3b-e8ca-47ee-bd64-\
+320047f6bd74"],
 
 Cell["\<\
 Installing things from the server is a simple process. It\[CloseCurlyQuote]s \
@@ -3600,17 +3601,17 @@ CellTagsIndex->{}
 *)
 (*NotebookFileOutline
 Notebook[{
-Cell[558, 20, 685, 12, 154, "Metadata",ExpressionUUID->"b46d40d5-866d-4dc9-b8a5-8fae0ca34f57"],
-Cell[1246, 34, 243, 6, 35, "Text",ExpressionUUID->"fb22c0b8-2dc9-4d3d-a672-8cafb49f22a2"],
+Cell[558, 20, 735, 13, 154, "Metadata",ExpressionUUID->"a392ad3b-e8ca-47ee-bd64-320047f6bd74"],
+Cell[1296, 35, 243, 6, 35, "Text",ExpressionUUID->"fb22c0b8-2dc9-4d3d-a672-8cafb49f22a2"],
 Cell[CellGroupData[{
-Cell[1514, 44, 368, 10, 32, "Item",ExpressionUUID->"4d49f03b-11f0-48db-8cd0-7e701259624c"],
-Cell[1885, 56, 490, 14, 32, "Item",ExpressionUUID->"61761e77-59c6-476f-827d-5df4b5d23efc"],
-Cell[2378, 72, 193, 3, 32, "Item",ExpressionUUID->"bd4e7f35-8eb5-4dbf-b5a7-8c917440e11c"]
+Cell[1564, 45, 368, 10, 32, "Item",ExpressionUUID->"4d49f03b-11f0-48db-8cd0-7e701259624c"],
+Cell[1935, 57, 490, 14, 32, "Item",ExpressionUUID->"61761e77-59c6-476f-827d-5df4b5d23efc"],
+Cell[2428, 73, 193, 3, 32, "Item",ExpressionUUID->"bd4e7f35-8eb5-4dbf-b5a7-8c917440e11c"]
 }, Open  ]],
-Cell[2586, 78, 211999, 3481, 308, "Text",ExpressionUUID->"c20f8878-5b0d-4bbc-b6b1-ec9883854d69"],
+Cell[2636, 79, 211999, 3481, 308, "Text",ExpressionUUID->"c20f8878-5b0d-4bbc-b6b1-ec9883854d69"],
 Cell[CellGroupData[{
-Cell[214610, 3563, 160, 3, 40, "Subsubsection",ExpressionUUID->"1415fce5-1644-4197-823e-bf36e16e339c"],
-Cell[214773, 3568, 539, 13, 35, "Text",ExpressionUUID->"c0feacec-caaf-4bf7-828a-c57ce6d35422"]
+Cell[214660, 3564, 160, 3, 40, "Subsubsection",ExpressionUUID->"1415fce5-1644-4197-823e-bf36e16e339c"],
+Cell[214823, 3569, 539, 13, 35, "Text",ExpressionUUID->"c0feacec-caaf-4bf7-828a-c57ce6d35422"]
 }, Open  ]]
 }
 ]

@@ -10,10 +10,10 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       158,          7]
-NotebookDataLength[      6298,        163]
-NotebookOptionsPosition[      4966,        136]
-NotebookOutlinePosition[      5394,        153]
-CellTagsIndexPosition[      5351,        150]
+NotebookDataLength[      6086,        159]
+NotebookOptionsPosition[      4754,        132]
+NotebookOutlinePosition[      5182,        149]
+CellTagsIndexPosition[      5139,        146]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
@@ -22,15 +22,16 @@ Cell[BoxData[
  RowBox[{"<|", "\[IndentingNewLine]", 
   RowBox[{"\"\<ExportOptions\>\"", "\[Rule]", "\[IndentingNewLine]", 
    RowBox[{"{", "\[IndentingNewLine]", 
-    RowBox[{"\"\<ContentExtension\>\"", "\[Rule]", "\"\<\>\""}], 
+    RowBox[{"\"\<ContentExtension\>\"", "\[Rule]", "\"\<.\>\""}], 
     "\[IndentingNewLine]", "}"}]}], "\[IndentingNewLine]", "|>"}]], "Metadata",\
 
  CellChangeTimes->{{3.732830406695567*^9, 3.732830432925774*^9}, {
   3.7328323350873213`*^9, 3.7328323409624166`*^9}, {3.737252361301955*^9, 
   3.737252376535769*^9}, {3.737252498001544*^9, 3.737252523498064*^9}, {
   3.737252573922865*^9, 3.7372525751526546`*^9}, {3.7373139225632677`*^9, 
-  3.7373139239475603`*^9}},ExpressionUUID->"d416a8fd-70b7-4fc5-ae42-\
-90ec507c6ce4"],
+  3.7373139239475603`*^9}, {3.737314095852454*^9, 
+  3.737314096688155*^9}},ExpressionUUID->"39fcda38-be26-4cf6-9afe-\
+a7589e521a63"],
 
 Cell["\<\
 This is the Wiki for the public Mathematica paclet server. Use cases and \
@@ -88,50 +89,45 @@ Cell[CellGroupData[{
 
 Cell[TextData[ButtonBox["Installation",
  BaseStyle->"Hyperlink",
- ButtonData->{"Installation.md", None}]], "Item",
- CellChangeTimes->{{3.73730865983604*^9, 3.737308664408993*^9}, {
-  3.73730909597779*^9, 
-  3.737309116261598*^9}},ExpressionUUID->"992e49fe-ed47-4fb3-bc93-\
-bc972e659ce2"],
+ ButtonData->{"Installation", None}]], "Item",
+ CellChangeTimes->{{3.737314185520543*^9, 
+  3.737314189807102*^9}},ExpressionUUID->"85977b25-8888-4734-84f8-\
+f616c2044fb4"],
 
 Cell[TextData[ButtonBox["Contributing",
  BaseStyle->"Hyperlink",
- ButtonData->{"Contributing.md", None}]], "Item",
- CellChangeTimes->{{3.7373095900432463`*^9, 
-  3.737309593689313*^9}},ExpressionUUID->"463abc90-9fc7-4fa7-a19a-\
-189a8de574fd"],
+ ButtonData->{"Contributing", None}]], "Item",
+ CellChangeTimes->{{3.737314194408368*^9, 
+  3.7373142108315697`*^9}},ExpressionUUID->"05d7ee4b-5c25-4943-8ad6-\
+212e146de7fa"],
 
 Cell[TextData[ButtonBox["Customization",
  BaseStyle->"Hyperlink",
- ButtonData->{"Customization.md", None}]], "Item",
- CellChangeTimes->{{3.73730912920922*^9, 3.7373091345882483`*^9}, {
-  3.7373137181850243`*^9, 
-  3.7373137242207212`*^9}},ExpressionUUID->"404fec58-b9a4-40db-a39d-\
-e95b39e0d6fa"],
+ ButtonData->{"Customization", None}]], "Item",
+ CellChangeTimes->{{3.737314217389771*^9, 
+  3.737314221761807*^9}},ExpressionUUID->"07ea470a-0ed1-469f-906c-\
+cb6d2928bf18"],
 
 Cell[TextData[ButtonBox["Interface Paclet",
  BaseStyle->"Hyperlink",
- ButtonData->{"InterfacePaclet.md", None}]], "Item",
- CellChangeTimes->{{3.73730912920922*^9, 3.7373091345882483`*^9}, {
-  3.737311985040279*^9, 
-  3.737311994227275*^9}},ExpressionUUID->"522aa850-fe97-431e-a5e6-\
-b502a48fd6d7"],
+ ButtonData->{"Interface Paclet", None}]], "Item",
+ CellChangeTimes->{{3.737314250909318*^9, 
+  3.737314255341394*^9}},ExpressionUUID->"af5e8e68-0d78-43fc-8175-\
+2d91f9f1cd8c"],
 
 Cell[TextData[ButtonBox["Bugs",
  BaseStyle->"Hyperlink",
- ButtonData->{"Bugs.md", None}]], "Item",
- CellChangeTimes->{{3.73730912920922*^9, 3.7373091345882483`*^9}, {
-  3.737313733833543*^9, 
-  3.737313733840561*^9}},ExpressionUUID->"5e869782-7d82-49bc-a925-\
-938c14146898"],
+ ButtonData->{"Bugs", None}]], "Item",
+ CellChangeTimes->{{3.7373142617816133`*^9, 
+  3.737314268945424*^9}},ExpressionUUID->"0958e862-e543-4b8a-b846-\
+82819a32975c"],
 
 Cell[TextData[ButtonBox["Paclets",
  BaseStyle->"Hyperlink",
- ButtonData->{"Paclets.md", None}]], "Item",
- CellChangeTimes->{{3.73730912920922*^9, 3.737309148800528*^9}, {
-  3.737313746743803*^9, 
-  3.737313746750473*^9}},ExpressionUUID->"29675615-39d0-4ab4-9941-\
-042502f01a29"]
+ ButtonData->{"Paclets", None}]], "Item",
+ CellChangeTimes->{{3.737314276020917*^9, 
+  3.7373142804548063`*^9}},ExpressionUUID->"5a657a2c-993f-4529-b495-\
+1964206757ee"]
 }, Open  ]]
 },
 WindowSize->{808, 755},
@@ -152,18 +148,18 @@ CellTagsIndex->{}
 *)
 (*NotebookFileOutline
 Notebook[{
-Cell[558, 20, 685, 12, 154, "Metadata",ExpressionUUID->"d416a8fd-70b7-4fc5-ae42-90ec507c6ce4"],
-Cell[1246, 34, 419, 8, 58, "Text",ExpressionUUID->"bfce54e9-a1be-4992-aeb0-60c4b4440e94"],
-Cell[1668, 44, 560, 12, 58, "Text",ExpressionUUID->"d9f2eb01-1e71-4b79-aaf7-829555c41642"],
-Cell[2231, 58, 810, 21, 58, "Text",ExpressionUUID->"b0ee0e35-40b5-4a3f-aea8-4a68ac73ccc4"],
-Cell[3044, 81, 192, 3, 35, "Text",ExpressionUUID->"1e093c9e-8c18-40ba-ba5e-2c4aa1b7e4dc"],
+Cell[558, 20, 735, 13, 154, "Metadata",ExpressionUUID->"39fcda38-be26-4cf6-9afe-a7589e521a63"],
+Cell[1296, 35, 419, 8, 58, "Text",ExpressionUUID->"bfce54e9-a1be-4992-aeb0-60c4b4440e94"],
+Cell[1718, 45, 560, 12, 58, "Text",ExpressionUUID->"d9f2eb01-1e71-4b79-aaf7-829555c41642"],
+Cell[2281, 59, 810, 21, 58, "Text",ExpressionUUID->"b0ee0e35-40b5-4a3f-aea8-4a68ac73ccc4"],
+Cell[3094, 82, 192, 3, 35, "Text",ExpressionUUID->"1e093c9e-8c18-40ba-ba5e-2c4aa1b7e4dc"],
 Cell[CellGroupData[{
-Cell[3261, 88, 287, 6, 32, "Item",ExpressionUUID->"992e49fe-ed47-4fb3-bc93-bc972e659ce2"],
-Cell[3551, 96, 242, 5, 32, "Item",ExpressionUUID->"463abc90-9fc7-4fa7-a19a-189a8de574fd"],
-Cell[3796, 103, 296, 6, 32, "Item",ExpressionUUID->"404fec58-b9a4-40db-a39d-e95b39e0d6fa"],
-Cell[4095, 111, 297, 6, 32, "Item",ExpressionUUID->"522aa850-fe97-431e-a5e6-b502a48fd6d7"],
-Cell[4395, 119, 274, 6, 32, "Item",ExpressionUUID->"5e869782-7d82-49bc-a925-938c14146898"],
-Cell[4672, 127, 278, 6, 32, "Item",ExpressionUUID->"29675615-39d0-4ab4-9941-042502f01a29"]
+Cell[3311, 89, 237, 5, 32, "Item",ExpressionUUID->"85977b25-8888-4734-84f8-f616c2044fb4"],
+Cell[3551, 96, 239, 5, 32, "Item",ExpressionUUID->"05d7ee4b-5c25-4943-8ad6-212e146de7fa"],
+Cell[3793, 103, 239, 5, 32, "Item",ExpressionUUID->"07ea470a-0ed1-469f-906c-cb6d2928bf18"],
+Cell[4035, 110, 245, 5, 32, "Item",ExpressionUUID->"af5e8e68-0d78-43fc-8175-2d91f9f1cd8c"],
+Cell[4283, 117, 223, 5, 32, "Item",ExpressionUUID->"0958e862-e543-4b8a-b846-82819a32975c"],
+Cell[4509, 124, 229, 5, 32, "Item",ExpressionUUID->"5a657a2c-993f-4529-b495-1964206757ee"]
 }, Open  ]]
 }
 ]
