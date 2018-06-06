@@ -10,21 +10,27 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       158,          7]
-NotebookDataLength[      1823,         61]
-NotebookOptionsPosition[      1319,         43]
-NotebookOutlinePosition[      1747,         60]
-CellTagsIndexPosition[      1704,         57]
+NotebookDataLength[      2247,         64]
+NotebookOptionsPosition[      1772,         48]
+NotebookOutlinePosition[      2200,         65]
+CellTagsIndexPosition[      2157,         62]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
 Notebook[{
+Cell[BoxData[
+ RowBox[{"<|", "\[IndentingNewLine]", 
+  RowBox[{"\"\<ExportOptions\>\"", "\[Rule]", "\[IndentingNewLine]", 
+   RowBox[{"{", "\[IndentingNewLine]", 
+    RowBox[{"\"\<ContentExtension\>\"", "\[Rule]", "\"\<\>\""}], 
+    "\[IndentingNewLine]", "}"}]}], "\[IndentingNewLine]", "|>"}]], "Metadata",\
 
-Cell[CellGroupData[{
-Cell["Bugs", "Section",
- CellChangeTimes->{{3.737308631710466*^9, 3.737308633238199*^9}, {
-  3.737313303075082*^9, 
-  3.737313303513403*^9}},ExpressionUUID->"a2cf3c46-fdc6-4db6-a95d-\
-f5880419303f"],
+ CellChangeTimes->{{3.732830406695567*^9, 3.732830432925774*^9}, {
+  3.7328323350873213`*^9, 3.7328323409624166`*^9}, {3.737252361301955*^9, 
+  3.737252376535769*^9}, {3.737252498001544*^9, 3.737252523498064*^9}, {
+  3.737252573922865*^9, 3.7372525751526546`*^9}, {3.7373139225632677`*^9, 
+  3.7373139239475603`*^9}},ExpressionUUID->"647fa420-125c-48ab-a630-\
+7f39325f20fa"],
 
 Cell[TextData[{
  "Bugs should be reported on the ",
@@ -39,7 +45,6 @@ this depends on the current workload of the maintainers."
  CellChangeTimes->{{3.737313306641037*^9, 
   3.737313373335779*^9}},ExpressionUUID->"5bdaaadf-9ce9-472c-919b-\
 560adf206935"]
-}, Open  ]]
 },
 WindowSize->{808, 755},
 WindowMargins->{{Automatic, 153}, {Automatic, 19}},
@@ -59,10 +64,8 @@ CellTagsIndex->{}
 *)
 (*NotebookFileOutline
 Notebook[{
-Cell[CellGroupData[{
-Cell[580, 22, 198, 4, 51, "Section",ExpressionUUID->"a2cf3c46-fdc6-4db6-a95d-f5880419303f"],
-Cell[781, 28, 522, 12, 58, "Text",ExpressionUUID->"5bdaaadf-9ce9-472c-919b-560adf206935"]
-}, Open  ]]
+Cell[558, 20, 685, 12, 154, "Metadata",ExpressionUUID->"647fa420-125c-48ab-a630-7f39325f20fa"],
+Cell[1246, 34, 522, 12, 58, "Text",ExpressionUUID->"5bdaaadf-9ce9-472c-919b-560adf206935"]
 }
 ]
 *)

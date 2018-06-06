@@ -1,9 +1,3 @@
-<a id="customization" style="width:0;height:0;margin:0;padding:0;">&zwnj;</a>
-
-# Customization
-
-You can customize the page generated for you paclet, as long as you stick within features that may be merged down to Markdown.
-
 <a id="via-pacletinfom" style="width:0;height:0;margin:0;padding:0;">&zwnj;</a>
 
 ## Via PacletInfo.m

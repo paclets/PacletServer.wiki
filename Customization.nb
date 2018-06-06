@@ -10,30 +10,27 @@
 NotebookFileLineBreakTest
 NotebookFileLineBreakTest
 NotebookDataPosition[       158,          7]
-NotebookDataLength[      9710,        263]
-NotebookOptionsPosition[      8051,        228]
-NotebookOutlinePosition[      8479,        245]
-CellTagsIndexPosition[      8436,        242]
+NotebookDataLength[      9560,        256]
+NotebookOptionsPosition[      8021,        224]
+NotebookOutlinePosition[      8449,        241]
+CellTagsIndexPosition[      8406,        238]
 WindowFrame->Normal*)
 
 (* Beginning of Notebook Content *)
 Notebook[{
+Cell[BoxData[
+ RowBox[{"<|", "\[IndentingNewLine]", 
+  RowBox[{"\"\<ExportOptions\>\"", "\[Rule]", "\[IndentingNewLine]", 
+   RowBox[{"{", "\[IndentingNewLine]", 
+    RowBox[{"\"\<ContentExtension\>\"", "\[Rule]", "\"\<\>\""}], 
+    "\[IndentingNewLine]", "}"}]}], "\[IndentingNewLine]", "|>"}]], "Metadata",\
 
-Cell[CellGroupData[{
-Cell["Customization", "Section",
- CellChangeTimes->{{3.737309425766622*^9, 3.7373094270936604`*^9}, {
-  3.737312509982983*^9, 
-  3.737312512044652*^9}},ExpressionUUID->"73fa65ea-49ca-47a7-92bf-\
-65b171da3c83"],
-
-Cell["\<\
-You can customize the page generated for you paclet, as long as you stick \
-within features that may be merged down to Markdown.\
-\>", "Text",
- CellChangeTimes->{{3.7373086656840267`*^9, 3.737308711804481*^9}, {
-  3.737312513650959*^9, 
-  3.737312555156736*^9}},ExpressionUUID->"fb22c0b8-2dc9-4d3d-a672-\
-8cafb49f22a2"],
+ CellChangeTimes->{{3.732830406695567*^9, 3.732830432925774*^9}, {
+  3.7328323350873213`*^9, 3.7328323409624166`*^9}, {3.737252361301955*^9, 
+  3.737252376535769*^9}, {3.737252498001544*^9, 3.737252523498064*^9}, {
+  3.737252573922865*^9, 3.7372525751526546`*^9}, {3.7373139225632677`*^9, 
+  3.7373139239475603`*^9}},ExpressionUUID->"dcb3d865-3643-4ee0-bf4e-\
+59a7af5f3825"],
 
 Cell[CellGroupData[{
 
@@ -107,27 +104,27 @@ Cell[BoxData[
 
 Cell[TextData[{
  "The ",
- Cell[BoxData["\"\<Tags\>\""], "InlineInput",
-  FormatType->"StandardForm",ExpressionUUID->
+ Cell[BoxData[
+ "\"\<Tags\>\""], "InlineInput",ExpressionUUID->
   "6b639939-02ad-4e75-9f10-3fc6349a45a2"],
  " and ",
- Cell[BoxData["\"\<Categories\>\""], "InlineInput",
-  FormatType->"StandardForm",ExpressionUUID->
+ Cell[BoxData[
+ "\"\<Categories\>\""], "InlineInput",ExpressionUUID->
   "cf55b6ea-d3f0-4e6e-aa9e-03ef55075cc1"],
  " will go into the search functionality and the ",
- Cell[BoxData["\"\<License\>\""], "InlineInput",
-  FormatType->"StandardForm",ExpressionUUID->
+ Cell[BoxData[
+ "\"\<License\>\""], "InlineInput",ExpressionUUID->
   "4c0c549f-ace0-48bd-a7ad-f6b2c96fbd83"],
  " will display on your page. On top of this any standard parameter (like the \
 ",
- Cell[BoxData["\"\<Description\>\""], "InlineInput",
-  FormatType->"StandardForm",ExpressionUUID->
+ Cell[BoxData[
+ "\"\<Description\>\""], "InlineInput",ExpressionUUID->
   "6d5fbfb5-4006-4f88-97e3-53fb058dafe7"],
  ") that you put here will be used instead of the default when building the \
 page. This can help if you\[CloseCurlyQuote]d like to be more verbose on the \
 paclet shingle than in the results from ",
- Cell[BoxData["PacletInformation"], "InlineInput",
-  FormatType->"StandardForm",ExpressionUUID->
+ Cell[BoxData[
+ "PacletInformation"], "InlineInput",ExpressionUUID->
   "0400a4ce-c838-4b06-bfe8-353ac134258f"],
  "."
 }], "Text",
@@ -224,7 +221,6 @@ the files in the ",
   3.73731323781522*^9}},ExpressionUUID->"8069bbef-9e7f-4910-bc94-\
 b630928998a1"]
 }, Open  ]]
-}, Open  ]]
 },
 WindowSize->{808, 755},
 WindowMargins->{{Automatic, 153}, {Automatic, 19}},
@@ -244,26 +240,23 @@ CellTagsIndex->{}
 *)
 (*NotebookFileOutline
 Notebook[{
+Cell[558, 20, 685, 12, 154, "Metadata",ExpressionUUID->"dcb3d865-3643-4ee0-bf4e-59a7af5f3825"],
 Cell[CellGroupData[{
-Cell[580, 22, 209, 4, 51, "Section",ExpressionUUID->"73fa65ea-49ca-47a7-92bf-65b171da3c83"],
-Cell[792, 28, 329, 7, 58, "Text",ExpressionUUID->"fb22c0b8-2dc9-4d3d-a672-8cafb49f22a2"],
-Cell[CellGroupData[{
-Cell[1146, 39, 166, 3, 41, "Subsection",ExpressionUUID->"8b7a6ef9-efaa-4747-8102-50c98dd995ed"],
-Cell[1315, 44, 1072, 27, 81, "Text",ExpressionUUID->"c7ea6a27-4c17-47c7-a9c0-c9f940fcc705"],
-Cell[2390, 73, 511, 11, 58, "Text",ExpressionUUID->"3e679c12-d0e4-4ee1-94f0-7b2c1651b5e5"],
-Cell[2904, 86, 817, 19, 151, "MathematicaLanguageCode",ExpressionUUID->"73f88a5f-2472-4807-9cfc-43ac1a538ae6"],
-Cell[3724, 107, 1208, 28, 104, "Text",ExpressionUUID->"d7436f3f-d054-4b1f-baee-94b1800678c4"]
+Cell[1268, 36, 166, 3, 41, "Subsection",ExpressionUUID->"8b7a6ef9-efaa-4747-8102-50c98dd995ed"],
+Cell[1437, 41, 1072, 27, 81, "Text",ExpressionUUID->"c7ea6a27-4c17-47c7-a9c0-c9f940fcc705"],
+Cell[2512, 70, 511, 11, 58, "Text",ExpressionUUID->"3e679c12-d0e4-4ee1-94f0-7b2c1651b5e5"],
+Cell[3026, 83, 817, 19, 151, "MathematicaLanguageCode",ExpressionUUID->"73f88a5f-2472-4807-9cfc-43ac1a538ae6"],
+Cell[3846, 104, 1068, 28, 104, "Text",ExpressionUUID->"d7436f3f-d054-4b1f-baee-94b1800678c4"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[4969, 140, 169, 3, 41, "Subsection",ExpressionUUID->"05339af8-35a5-4bbe-b917-fbaf447c4b9d"],
-Cell[5141, 145, 603, 16, 58, "Text",ExpressionUUID->"50916bab-a2df-4c06-bb0c-6c7bc55aa1bc"],
-Cell[5747, 163, 1173, 30, 58, "Text",ExpressionUUID->"5fd1a607-1c4a-42cf-8b5b-dd6e8ba70b51"],
-Cell[6923, 195, 180, 3, 35, "Text",ExpressionUUID->"f1c3c4f9-b227-48b3-89f0-1880e87f2786"]
+Cell[4951, 137, 169, 3, 41, "Subsection",ExpressionUUID->"05339af8-35a5-4bbe-b917-fbaf447c4b9d"],
+Cell[5123, 142, 603, 16, 58, "Text",ExpressionUUID->"50916bab-a2df-4c06-bb0c-6c7bc55aa1bc"],
+Cell[5729, 160, 1173, 30, 81, "Text",ExpressionUUID->"5fd1a607-1c4a-42cf-8b5b-dd6e8ba70b51"],
+Cell[6905, 192, 180, 3, 35, "Text",ExpressionUUID->"f1c3c4f9-b227-48b3-89f0-1880e87f2786"]
 }, Open  ]],
 Cell[CellGroupData[{
-Cell[7140, 203, 222, 4, 41, "Subsection",ExpressionUUID->"0e3f2e0b-8b4a-4c72-8e7f-d88df33b7618"],
-Cell[7365, 209, 658, 15, 58, "Text",ExpressionUUID->"8069bbef-9e7f-4910-bc94-b630928998a1"]
-}, Open  ]]
+Cell[7122, 200, 222, 4, 41, "Subsection",ExpressionUUID->"0e3f2e0b-8b4a-4c72-8e7f-d88df33b7618"],
+Cell[7347, 206, 658, 15, 58, "Text",ExpressionUUID->"8069bbef-9e7f-4910-bc94-b630928998a1"]
 }, Open  ]]
 }
 ]

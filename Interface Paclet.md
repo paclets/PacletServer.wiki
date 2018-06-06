@@ -1,7 +1,3 @@
-<a id="interface-paclet" style="width:0;height:0;margin:0;padding:0;">&zwnj;</a>
-
-# Interface Paclet
-
 *Note that the interface paclet is in beta. Please report features that don't work on its * *[GitHub Issues page](https://github.com/b3m2a1/mathematica-PublicPacletServer/issues)* *.*
 
 There is an interface paclet for the server. You can get it off the server and then to load it run:

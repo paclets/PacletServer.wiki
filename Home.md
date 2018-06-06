@@ -1,7 +1,3 @@
-<a id="mathematica-paclet-server" style="width:0;height:0;margin:0;padding:0;">&zwnj;</a>
-
-# Mathematica Paclet Server
-
 This is the Wiki for the public Mathematica paclet server. Use cases and other details for the server can be found here. 
 
 This server is a community project maintained by some members of the  [Mathematica StackExchange community](https://mathematica.stackexchange.com/)  with the hopes that it make development in Mathematica a nicer prospect.

@@ -1,7 +1,3 @@
-<a id="installation" style="width:0;height:0;margin:0;padding:0;">&zwnj;</a>
-
-# Installation
-
 Installing things from the server is a simple process. It's three steps:
 
 * Head over to the  [main package index](https://paclets.github.io/PacletServer/)
@@ -10,7 +6,7 @@ Installing things from the server is a simple process. It's three steps:
 
 * Follow the installation instructions on the page:
 
-![installation-3905289288399874818]({filename}/img/installation-3905289288399874818.png)
+![installation-3905289288399874818](/img/installation-3905289288399874818.png)
 
 ### Downloads
 
