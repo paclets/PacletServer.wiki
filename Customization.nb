@@ -1,0 +1,271 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 11.3' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[      9710,        263]
+NotebookOptionsPosition[      8051,        228]
+NotebookOutlinePosition[      8479,        245]
+CellTagsIndexPosition[      8436,        242]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["Customization", "Section",
+ CellChangeTimes->{{3.737309425766622*^9, 3.7373094270936604`*^9}, {
+  3.737312509982983*^9, 
+  3.737312512044652*^9}},ExpressionUUID->"73fa65ea-49ca-47a7-92bf-\
+65b171da3c83"],
+
+Cell["\<\
+You can customize the page generated for you paclet, as long as you stick \
+within features that may be merged down to Markdown.\
+\>", "Text",
+ CellChangeTimes->{{3.7373086656840267`*^9, 3.737308711804481*^9}, {
+  3.737312513650959*^9, 
+  3.737312555156736*^9}},ExpressionUUID->"fb22c0b8-2dc9-4d3d-a672-\
+8cafb49f22a2"],
+
+Cell[CellGroupData[{
+
+Cell["Via PacletInfo.m", "Subsection",
+ CellChangeTimes->{{3.737312821904736*^9, 
+  3.7373128269625607`*^9}},ExpressionUUID->"8b7a6ef9-efaa-4747-8102-\
+50c98dd995ed"],
+
+Cell[TextData[{
+ "The first simple customization you can provide is simply a change to the ",
+ Cell[BoxData["\"\<PacletInfo.m\>\""], "InlineInput",
+  FormatType->"StandardForm",ExpressionUUID->
+  "e9e9c619-c0ac-45cd-b22c-6ad2082d5f8b"],
+ " file of your package. Any valid parameters you use there will make their \
+way onto the paclet page. Some good examples of these files may be found ",
+ ButtonBox["here",
+  BaseStyle->"Hyperlink",
+  ButtonData->{
+    URL["https://github.com/szhorvat/MaTeX/blob/master/MaTeX/PacletInfo.m"], 
+    None},
+  ButtonNote->
+   "https://github.com/szhorvat/MaTeX/blob/master/MaTeX/PacletInfo.m"],
+ " or ",
+ ButtonBox["here",
+  BaseStyle->"Hyperlink",
+  ButtonData->{
+    URL["https://github.com/b3m2a1/mathematica-BTools/blob/master/PacletInfo.\
+m"], None},
+  ButtonNote->
+   "https://github.com/b3m2a1/mathematica-BTools/blob/master/PacletInfo.m"],
+ "."
+}], "Text",
+ CellChangeTimes->{{3.737312562432497*^9, 3.737312616202273*^9}, {
+  3.737312670648077*^9, 
+  3.737312689564498*^9}},ExpressionUUID->"c7ea6a27-4c17-47c7-a9c0-\
+c9f940fcc705"],
+
+Cell[TextData[{
+ "On top of this you can add information via the custom ",
+ Cell[BoxData["\"\<PacletServer\>\""], "InlineInput",
+  FormatType->"StandardForm",ExpressionUUID->
+  "d6235911-762a-4eae-8dd3-45b7e3635c9b"],
+ " extension. Here\[CloseCurlyQuote]s an example of the things that can be \
+added to this extension:"
+}], "Text",
+ CellChangeTimes->{{3.737312617480034*^9, 3.7373126675379972`*^9}, {
+  3.7373127034739037`*^9, 
+  3.737312742988255*^9}},ExpressionUUID->"3e679c12-d0e4-4ee1-94f0-\
+7b2c1651b5e5"],
+
+Cell[BoxData[
+ RowBox[{"{", "\n", "\t\t", 
+  RowBox[{"\"\<PacletServer\>\"", ",", "\n", "\t\t", 
+   RowBox[{"\"\<Tags\>\"", " ", "->", " ", 
+    RowBox[{"{", " ", 
+     RowBox[{"\"\<tag1\>\"", ",", " ", "\"\<tag2\>\"", ",", " ", "..."}], 
+     "}"}]}], ",", "\n", "\t\t", 
+   RowBox[{"\"\<Categories\>\"", " ", "->", " ", 
+    RowBox[{"{", 
+     RowBox[{
+     "\"\<Category1\>\"", ",", " ", "\"\<Category2\>\"", ",", " ", "..."}], 
+     "}"}]}], ",", "\n", "\t\t", 
+   RowBox[{
+   "\"\<Description\>\"", " ", "->", " ", 
+    "\"\<Long-form description for the page\>\""}], ",", "\n", "\t\t", 
+   RowBox[{"\"\<License\>\"", " ", "->", " ", "\"\<YourLicense\>\""}]}], "\n",
+   "\t", "}"}]], "MathematicaLanguageCode",
+ CellChangeTimes->{
+  3.737312700963624*^9},ExpressionUUID->"73f88a5f-2472-4807-9cfc-\
+43ac1a538ae6"],
+
+Cell[TextData[{
+ "The ",
+ Cell[BoxData["\"\<Tags\>\""], "InlineInput",
+  FormatType->"StandardForm",ExpressionUUID->
+  "6b639939-02ad-4e75-9f10-3fc6349a45a2"],
+ " and ",
+ Cell[BoxData["\"\<Categories\>\""], "InlineInput",
+  FormatType->"StandardForm",ExpressionUUID->
+  "cf55b6ea-d3f0-4e6e-aa9e-03ef55075cc1"],
+ " will go into the search functionality and the ",
+ Cell[BoxData["\"\<License\>\""], "InlineInput",
+  FormatType->"StandardForm",ExpressionUUID->
+  "4c0c549f-ace0-48bd-a7ad-f6b2c96fbd83"],
+ " will display on your page. On top of this any standard parameter (like the \
+",
+ Cell[BoxData["\"\<Description\>\""], "InlineInput",
+  FormatType->"StandardForm",ExpressionUUID->
+  "6d5fbfb5-4006-4f88-97e3-53fb058dafe7"],
+ ") that you put here will be used instead of the default when building the \
+page. This can help if you\[CloseCurlyQuote]d like to be more verbose on the \
+paclet shingle than in the results from ",
+ Cell[BoxData["PacletInformation"], "InlineInput",
+  FormatType->"StandardForm",ExpressionUUID->
+  "0400a4ce-c838-4b06-bfe8-353ac134258f"],
+ "."
+}], "Text",
+ CellChangeTimes->{{3.737312745746215*^9, 
+  3.737312844031933*^9}},ExpressionUUID->"d7436f3f-d054-4b1f-baee-\
+94b1800678c4"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Via Markdown Notebook", "Subsection",
+ CellChangeTimes->{{3.737312851481287*^9, 
+  3.737312854722924*^9}},ExpressionUUID->"05339af8-35a5-4bbe-b917-\
+fbaf447c4b9d"],
+
+Cell[TextData[{
+ "Customizations can be done to the Markdown notebook from which the .md file \
+is generated. An example of one of these notebooks is ",
+ ButtonBox["here",
+  BaseStyle->"Hyperlink",
+  ButtonData->{
+    URL["https://github.com/paclets/PacletServer/blob/master/content/posts/\
+BTools.nb"], None},
+  ButtonNote->
+   "https://github.com/paclets/PacletServer/blob/master/content/posts/BTools.\
+nb"],
+ "."
+}], "Text",
+ CellChangeTimes->{{3.7373128899284897`*^9, 3.737312921537684*^9}, {
+  3.73731295738615*^9, 
+  3.737312957392478*^9}},ExpressionUUID->"50916bab-a2df-4c06-bb0c-\
+6c7bc55aa1bc"],
+
+Cell[TextData[{
+ "Most features that can be implemented in Markdown are implemented for these \
+notebooks, including export of ",
+ Cell[BoxData["\"\<Text\>\""], "InlineInput",
+  FormatType->"StandardForm",ExpressionUUID->
+  "1d7d5786-9dea-48b3-a6dc-1cdde0c6ef07"],
+ ", ",
+ Cell[BoxData["\"\<Code\>\""], "InlineInput",
+  FormatType->"StandardForm",ExpressionUUID->
+  "52102263-c1af-4671-bbc9-a405a50588c9"],
+ ", ",
+ Cell[BoxData["\"\<Output\>\""], "InlineInput",
+  FormatType->"StandardForm",ExpressionUUID->
+  "3a591fc6-32de-4428-893c-f80e573f9fcb"],
+ ", ",
+ Cell[BoxData["\"\<Section\>\""], "InlineInput",
+  FormatType->"StandardForm",ExpressionUUID->
+  "5e081338-22a3-4357-ba14-5c3ec540706c"],
+ ", ",
+ Cell[BoxData["\"\<Subsection\>\""], "InlineInput",
+  FormatType->"StandardForm",ExpressionUUID->
+  "87777f34-6960-4d45-8c18-b4af95a1c789"],
+ ", ",
+ Cell[BoxData["\"\<Subsubsection\>\""], "InlineInput",
+  FormatType->"StandardForm",ExpressionUUID->
+  "0d3d7cd0-8381-4ec6-ab40-c30c4b9291c3"],
+ " and a number of custom styled cells."
+}], "Text",
+ CellChangeTimes->{{3.737312964546878*^9, 
+  3.737313026277622*^9}},ExpressionUUID->"5fd1a607-1c4a-42cf-8b5b-\
+dd6e8ba70b51"],
+
+Cell["More info can be provided if desired", "Text",
+ CellChangeTimes->{{3.7373131183786592`*^9, 
+  3.737313127204604*^9}},ExpressionUUID->"f1c3c4f9-b227-48b3-89f0-\
+1880e87f2786"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Custom Pages and Themes", "Subsection",
+ CellChangeTimes->{{3.737313130426529*^9, 3.737313132412488*^9}, {
+  3.737313179473205*^9, 
+  3.7373131839971952`*^9}},ExpressionUUID->"0e3f2e0b-8b4a-4c72-8e7f-\
+d88df33b7618"],
+
+Cell[TextData[{
+ "You can also add custom pages to the server in the ",
+ Cell[BoxData["\"\<content/pages\>\""], "InlineInput",
+  FormatType->"StandardForm",ExpressionUUID->
+  "b8acf957-af6d-4a87-b698-d952344ed3ef"],
+ " folder. Add these as either raw HTML or Markdown and \
+they\[CloseCurlyQuote]ll be built in. Similarly theme changes may be added to \
+the files in the ",
+ Cell[BoxData["\"\<theme\>\""], "InlineInput",
+  FormatType->"StandardForm",ExpressionUUID->
+  "6576210a-0b3c-4303-a47b-d393685b15d7"],
+ " folder."
+}], "Text",
+ CellChangeTimes->{{3.737313106554879*^9, 
+  3.73731323781522*^9}},ExpressionUUID->"8069bbef-9e7f-4910-bc94-\
+b630928998a1"]
+}, Open  ]]
+}, Open  ]]
+},
+WindowSize->{808, 755},
+WindowMargins->{{Automatic, 153}, {Automatic, 19}},
+FrontEndVersion->"11.3 for Mac OS X x86 (32-bit, 64-bit Kernel) (March 5, \
+2018)",
+StyleDefinitions->FrontEnd`FileName[{"BTools"}, "MarkdownNotebook.nb", 
+  CharacterEncoding -> "UTF-8"]
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[580, 22, 209, 4, 51, "Section",ExpressionUUID->"73fa65ea-49ca-47a7-92bf-65b171da3c83"],
+Cell[792, 28, 329, 7, 58, "Text",ExpressionUUID->"fb22c0b8-2dc9-4d3d-a672-8cafb49f22a2"],
+Cell[CellGroupData[{
+Cell[1146, 39, 166, 3, 41, "Subsection",ExpressionUUID->"8b7a6ef9-efaa-4747-8102-50c98dd995ed"],
+Cell[1315, 44, 1072, 27, 81, "Text",ExpressionUUID->"c7ea6a27-4c17-47c7-a9c0-c9f940fcc705"],
+Cell[2390, 73, 511, 11, 58, "Text",ExpressionUUID->"3e679c12-d0e4-4ee1-94f0-7b2c1651b5e5"],
+Cell[2904, 86, 817, 19, 151, "MathematicaLanguageCode",ExpressionUUID->"73f88a5f-2472-4807-9cfc-43ac1a538ae6"],
+Cell[3724, 107, 1208, 28, 104, "Text",ExpressionUUID->"d7436f3f-d054-4b1f-baee-94b1800678c4"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4969, 140, 169, 3, 41, "Subsection",ExpressionUUID->"05339af8-35a5-4bbe-b917-fbaf447c4b9d"],
+Cell[5141, 145, 603, 16, 58, "Text",ExpressionUUID->"50916bab-a2df-4c06-bb0c-6c7bc55aa1bc"],
+Cell[5747, 163, 1173, 30, 58, "Text",ExpressionUUID->"5fd1a607-1c4a-42cf-8b5b-dd6e8ba70b51"],
+Cell[6923, 195, 180, 3, 35, "Text",ExpressionUUID->"f1c3c4f9-b227-48b3-89f0-1880e87f2786"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[7140, 203, 222, 4, 41, "Subsection",ExpressionUUID->"0e3f2e0b-8b4a-4c72-8e7f-d88df33b7618"],
+Cell[7365, 209, 658, 15, 58, "Text",ExpressionUUID->"8069bbef-9e7f-4910-bc94-b630928998a1"]
+}, Open  ]]
+}, Open  ]]
+}
+]
+*)
+

@@ -1,0 +1,304 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 11.3' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[     11421,        296]
+NotebookOptionsPosition[      8528,        244]
+NotebookOutlinePosition[      8956,        261]
+CellTagsIndexPosition[      8913,        258]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["Interface Paclet", "Section",
+ CellChangeTimes->{{3.737308631710466*^9, 3.737308633238199*^9}, {
+  3.7373120250891323`*^9, 
+  3.737312028742321*^9}},ExpressionUUID->"a2cf3c46-fdc6-4db6-a95d-\
+f5880419303f"],
+
+Cell[TextData[{
+ StyleBox["Note that the interface paclet is in beta. Please report features \
+that don\[CloseCurlyQuote]t work on its ",
+  FontSlant->"Italic"],
+ StyleBox[ButtonBox["GitHub Issues page",
+  BaseStyle->"Hyperlink",
+  ButtonData->{
+    URL["https://github.com/b3m2a1/mathematica-PublicPacletServer/issues"], 
+    None},
+  ButtonNote->
+   "https://github.com/b3m2a1/mathematica-PublicPacletServer/issues"],
+  FontSlant->"Italic"],
+ StyleBox[".",
+  FontSlant->"Italic"]
+}], "Text",
+ CellChangeTimes->{{3.7373121501231327`*^9, 
+  3.737312204871451*^9}},ExpressionUUID->"d2b7c9cc-311d-404a-a0d8-\
+133b2d59d7b0"],
+
+Cell["\<\
+There is an interface paclet for the server. You can get it off the server \
+and then to load it run:\
+\>", "Text",
+ CellChangeTimes->{{3.737312030656288*^9, 
+  3.737312061364484*^9}},ExpressionUUID->"21bb6d84-0158-44e0-8e94-\
+8c2341b1121b"],
+
+Cell[BoxData[
+ RowBox[{"<<", "PublicPacletServer`"}]], "MathematicaLanguageCode",
+ CellChangeTimes->{{3.7372393058352413`*^9, 3.737239451872922*^9}, {
+  3.7373119000147552`*^9, 3.737311900277807*^9}},
+ CellLabel->
+  "In[398]:=",ExpressionUUID->"724941f5-ff4b-47a6-a5a5-7990a1615564"],
+
+Cell["It supports a number of different methods", "Text",
+ CellChangeTimes->{{3.73731206370035*^9, 3.737312072598263*^9}, {
+  3.737312146647284*^9, 
+  3.737312147444874*^9}},ExpressionUUID->"da781525-9d07-43cb-a848-\
+053e2c8d5836"],
+
+Cell[CellGroupData[{
+
+Cell["Registering a Paclet", "Subsection",
+ CellChangeTimes->{{3.73731183650073*^9, 
+  3.7373118588220587`*^9}},ExpressionUUID->"4acf1ebc-1868-46ec-ae9f-\
+b5e2e39a9802"],
+
+Cell[TextData[{
+ "To register a paclet you simply call the ",
+ Cell[BoxData["\"\<RegisterPaclet\>\""], "InlineInput",
+  FormatType->"StandardForm",ExpressionUUID->
+  "db580d5e-3ae9-489a-964f-9c77a90e57a3"],
+ " method of the server: "
+}], "Text",
+ CellChangeTimes->{{3.7373118792302017`*^9, 
+  3.7373119165652637`*^9}},ExpressionUUID->"9d5e9928-c1a3-4920-a7b9-\
+5952cba33609"],
+
+Cell[BoxData[
+ RowBox[{"PublicPacletServer", "[", "\n", "\t", 
+  RowBox[{"\"\<RegisterPaclet\>\"", ",", " ", "\n", "\t", 
+   RowBox[{"<|", "\n", "\t\t", 
+    RowBox[{
+     RowBox[{"\"\<Name\>\"", "->", "\"\<YourPacletName\>\""}], ",", "\n", 
+     "\t\t", 
+     RowBox[{
+     "\"\<URL\>\"", "\[Rule]", 
+      "\"\<https://github.com/your/yourCoolPaclet\>\""}], ",", "\n", "\t\t", 
+     RowBox[{"\"\<Author\>\"", "\[Rule]", "\"\<Your Name\>\""}]}], "\n", 
+    "\t\t", "|>"}]}], "\n", "\t", "]"}]], "MathematicaLanguageCode",
+ CellChangeTimes->{{3.7372393058352413`*^9, 3.737239451872922*^9}, {
+  3.737311903260337*^9, 
+  3.7373119040284023`*^9}},ExpressionUUID->"111dc636-3dd7-4a0a-93ec-\
+1ffe032e3464"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Requesting a Paclet Update", "Subsection",
+ CellChangeTimes->{{3.73731183650073*^9, 3.7373118588220587`*^9}, {
+  3.737312084574395*^9, 
+  3.737312091883792*^9}},ExpressionUUID->"84003dd8-a76c-4479-814c-\
+a1935403024a"],
+
+Cell[TextData[{
+ "To request an update to a paclet you submitted you can call the ",
+ Cell[BoxData["\"\<RequestPacletUpdate\>\""], "InlineInput",
+  FormatType->"StandardForm",ExpressionUUID->
+  "b9cf52b9-a442-45b3-ba9d-f6d1b56eb891"],
+ " method of the server: "
+}], "Text",
+ CellChangeTimes->{{3.7373118792302017`*^9, 3.7373119165652637`*^9}, {
+  3.7373120933481503`*^9, 
+  3.737312116501226*^9}},ExpressionUUID->"7e04d88d-d215-4d0f-8ebb-\
+8d434c493d95"],
+
+Cell[BoxData[
+ RowBox[{"PublicPacletServer", "[", 
+  RowBox[{"\"\<RequestPacletUpdate\>\"", ",", " ", "\"\<YourPacletName\>\""}],
+   "]"}]], "MathematicaLanguageCode",
+ CellChangeTimes->{{3.7372393058352413`*^9, 3.737239451872922*^9}, {
+  3.737311903260337*^9, 3.7373119040284023`*^9}, {3.737312127638339*^9, 
+  3.737312134605608*^9}},ExpressionUUID->"f168e4c2-4de5-4439-a09a-\
+52fd8e32b1e9"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Creating a Fork", "Subsection",
+ CellChangeTimes->{{3.737312216217902*^9, 
+  3.737312219187578*^9}},ExpressionUUID->"efbcdbc8-046c-48ed-8018-\
+b7dad2e31fc4"],
+
+Cell["\<\
+You can create a fork of the server in your own personal GitHub space by \
+running\
+\>", "Text",
+ CellChangeTimes->{{3.737312220745679*^9, 
+  3.737312238443123*^9}},ExpressionUUID->"bb085214-1065-4995-bcf5-\
+f75efc2a3c81"],
+
+Cell[BoxData[
+ RowBox[{"PublicPacletServer", "[", "\"\<Fork\>\"", 
+  "]"}]], "MathematicaLanguageCode",
+ CellChangeTimes->{{3.7372393058352413`*^9, 3.737239451872922*^9}, {
+  3.737311903260337*^9, 3.7373119040284023`*^9}, {3.737312127638339*^9, 
+  3.737312134605608*^9}, {3.7373122442601423`*^9, 
+  3.737312246306628*^9}},ExpressionUUID->"e863a86d-3202-4424-8699-\
+9799edf5e643"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Creating a Clone", "Subsection",
+ CellChangeTimes->{{3.737312216217902*^9, 3.737312219187578*^9}, {
+  3.737312257059445*^9, 
+  3.7373122579308453`*^9}},ExpressionUUID->"2ea9681f-08a1-45a7-b279-\
+96ed08ae6869"],
+
+Cell["If you have a fork of the server, you can clone that via", "Text",
+ CellChangeTimes->{{3.737312220745679*^9, 
+  3.7373122663380136`*^9}},ExpressionUUID->"a5a4a7a3-2800-469a-9fcb-\
+5c1927c8a312"],
+
+Cell[BoxData[
+ RowBox[{"PublicPacletServer", "[", "\"\<Clone\>\"", 
+  "]"}]], "MathematicaLanguageCode",
+ CellChangeTimes->{{3.7372393058352413`*^9, 3.737239451872922*^9}, {
+  3.737311903260337*^9, 3.7373119040284023`*^9}, {3.737312127638339*^9, 
+  3.737312134605608*^9}, {3.7373122442601423`*^9, 
+  3.737312271937953*^9}},ExpressionUUID->"30e4145d-48b1-4d14-90fa-\
+22f190fa051d"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Submitting a Paclet", "Subsection",
+ CellChangeTimes->{{3.73731183650073*^9, 3.7373118588220587`*^9}, {
+  3.73731192167756*^9, 
+  3.737311926925502*^9}},ExpressionUUID->"7a84c1a9-979e-49d0-8555-\
+db484951ec9b"],
+
+Cell[TextData[{
+ "To submit a paclet that can be found via ",
+ Cell[BoxData["PacletFind"], "InlineInput",
+  FormatType->"StandardForm",ExpressionUUID->
+  "eb0a2675-3400-4dba-a445-d2723addfbfd"],
+ " you can just run"
+}], "Text",
+ CellChangeTimes->{{3.7373118792302017`*^9, 3.737311929373411*^9}, {
+  3.737312278448584*^9, 
+  3.7373122925064898`*^9}},ExpressionUUID->"bfb27d91-1aa7-45bf-8e2b-\
+b7db7c172353"],
+
+Cell[BoxData[
+ RowBox[{"PublicPacletServer", "[", 
+  RowBox[{"\"\<SubmitPacletToFork\>\"", ",", " ", "\"\<YourPacletName\>\""}], 
+  "]"}]], "MathematicaLanguageCode",
+ CellChangeTimes->{{3.7372393058352413`*^9, 3.737239451872922*^9}, {
+  3.737311903260337*^9, 3.7373119040284023`*^9}, {3.737312294072764*^9, 
+  3.7373123069601994`*^9}},ExpressionUUID->"7788a142-8d2c-460c-b19f-\
+57847dd5b89d"],
+
+Cell["\<\
+If it can\[CloseCurlyQuote]t be found you\[CloseCurlyQuote]ll need to pass \
+the path to its file or the directory that it\[CloseCurlyQuote]s built from\
+\>", "Text",
+ CellChangeTimes->{{3.7373123107458477`*^9, 
+  3.737312333687558*^9}},ExpressionUUID->"3fe21384-8f3b-4e29-a52b-\
+d3b0e8341870"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Submitting a Pull Request", "Subsection",
+ CellChangeTimes->{{3.73731183650073*^9, 3.7373118588220587`*^9}, {
+  3.73731192167756*^9, 3.737311926925502*^9}, {3.737312340361848*^9, 
+  3.737312346513007*^9}},ExpressionUUID->"2cd24bfc-8698-40a5-aa22-\
+314cd102b28d"],
+
+Cell["After making changes you can submit a pull request by:", "Text",
+ CellChangeTimes->{{3.737312348007375*^9, 
+  3.737312363144493*^9}},ExpressionUUID->"16f6de91-594d-43a8-9bc9-\
+caa52289666a"],
+
+Cell[BoxData[
+ RowBox[{"PublicPacletServer", "[", "\"\<SubmitPullRequest\>\"", 
+  "]"}]], "MathematicaLanguageCode",
+ CellChangeTimes->{{3.7372393058352413`*^9, 3.737239451872922*^9}, {
+  3.737311903260337*^9, 3.7373119040284023`*^9}, {3.737312294072764*^9, 
+  3.7373123069601994`*^9}, {3.7373123700011473`*^9, 
+  3.737312377154757*^9}},ExpressionUUID->"5c0760b2-2d3f-4276-84ec-\
+81507cc1aff7"]
+}, Open  ]]
+}, Open  ]]
+},
+WindowSize->{808, 755},
+WindowMargins->{{Automatic, 153}, {Automatic, 19}},
+FrontEndVersion->"11.3 for Mac OS X x86 (32-bit, 64-bit Kernel) (March 5, \
+2018)",
+StyleDefinitions->FrontEnd`FileName[{"BTools"}, "MarkdownNotebook.nb", 
+  CharacterEncoding -> "UTF-8"]
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[580, 22, 212, 4, 51, "Section",ExpressionUUID->"a2cf3c46-fdc6-4db6-a95d-f5880419303f"],
+Cell[795, 28, 621, 17, 35, "Text",ExpressionUUID->"d2b7c9cc-311d-404a-a0d8-133b2d59d7b0"],
+Cell[1419, 47, 251, 6, 35, "Text",ExpressionUUID->"21bb6d84-0158-44e0-8e94-8c2341b1121b"],
+Cell[1673, 55, 283, 5, 36, "MathematicaLanguageCode",ExpressionUUID->"724941f5-ff4b-47a6-a5a5-7990a1615564"],
+Cell[1959, 62, 231, 4, 35, "Text",ExpressionUUID->"da781525-9d07-43cb-a848-053e2c8d5836"],
+Cell[CellGroupData[{
+Cell[2215, 70, 169, 3, 41, "Subsection",ExpressionUUID->"4acf1ebc-1868-46ec-ae9f-b5e2e39a9802"],
+Cell[2387, 75, 375, 9, 35, "Text",ExpressionUUID->"9d5e9928-c1a3-4920-a7b9-5952cba33609"],
+Cell[2765, 86, 701, 15, 170, "MathematicaLanguageCode",ExpressionUUID->"111dc636-3dd7-4a0a-93ec-1ffe032e3464"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[3503, 106, 224, 4, 41, "Subsection",ExpressionUUID->"84003dd8-a76c-4479-814c-a1935403024a"],
+Cell[3730, 112, 454, 10, 35, "Text",ExpressionUUID->"7e04d88d-d215-4d0f-8ebb-8d434c493d95"],
+Cell[4187, 124, 392, 7, 36, "MathematicaLanguageCode",ExpressionUUID->"f168e4c2-4de5-4439-a09a-52fd8e32b1e9"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4616, 136, 163, 3, 41, "Subsection",ExpressionUUID->"efbcdbc8-046c-48ed-8018-b7dad2e31fc4"],
+Cell[4782, 141, 232, 6, 35, "Text",ExpressionUUID->"bb085214-1065-4995-bcf5-f75efc2a3c81"],
+Cell[5017, 149, 379, 7, 36, "MathematicaLanguageCode",ExpressionUUID->"e863a86d-3202-4424-8699-9799edf5e643"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[5433, 161, 215, 4, 41, "Subsection",ExpressionUUID->"2ea9681f-08a1-45a7-b279-96ed08ae6869"],
+Cell[5651, 167, 200, 3, 35, "Text",ExpressionUUID->"a5a4a7a3-2800-469a-9fcb-5c1927c8a312"],
+Cell[5854, 172, 380, 7, 36, "MathematicaLanguageCode",ExpressionUUID->"30e4145d-48b1-4d14-90fa-22f190fa051d"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[6271, 184, 216, 4, 41, "Subsection",ExpressionUUID->"7a84c1a9-979e-49d0-8555-db484951ec9b"],
+Cell[6490, 190, 406, 10, 35, "Text",ExpressionUUID->"bfb27d91-1aa7-45bf-8e2b-b7db7c172353"],
+Cell[6899, 202, 393, 7, 36, "MathematicaLanguageCode",ExpressionUUID->"7788a142-8d2c-460c-b19f-57847dd5b89d"],
+Cell[7295, 211, 304, 6, 35, "Text",ExpressionUUID->"3fe21384-8f3b-4e29-a52b-d3b0e8341870"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[7636, 222, 268, 4, 41, "Subsection",ExpressionUUID->"2cd24bfc-8698-40a5-aa22-314cd102b28d"],
+Cell[7907, 228, 196, 3, 35, "Text",ExpressionUUID->"16f6de91-594d-43a8-9bc9-caa52289666a"],
+Cell[8106, 233, 394, 7, 36, "MathematicaLanguageCode",ExpressionUUID->"5c0760b2-2d3f-4276-84ec-81507cc1aff7"]
+}, Open  ]]
+}, Open  ]]
+}
+]
+*)
+
